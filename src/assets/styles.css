@@ -1,0 +1,105 @@
+/* ===== Глобальные ===== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'JetBrains Mono', monospace;
+  background-color: #1e1e1e;
+  color: #eeeeee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* ===== Контейнер ===== */
+.container {
+  background-color: #2a2a2a;
+  padding: 2rem;
+  border-radius: 14px;
+  max-width: 720px;
+  width: 90%;
+  box-shadow: 0 0 20px rgba(0, 255, 150, 0.2);
+  animation: fadeInUp 0.5s ease;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h1, h2 {
+  text-align: center;
+  color: #00ffc6;
+  margin-bottom: 1.5rem;
+}
+
+p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* ===== Кнопки ===== */
+button {
+  display: block;
+  width: 100%;
+  padding: 0.9rem 1rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 10px;
+  margin: 0.5rem 0;
+  background-color: #333;
+  color: #eee;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid #555;
+}
+
+button:hover {
+  background-color: #00ffc6;
+  color: #111;
+}
+
+/* ===== Состояния ответов ===== */
+.correct {
+  background-color: #00c853 !important;
+  color: #fff !important;
+  border-color: #00c853;
+}
+
+.incorrect {
+  background-color: #d50000 !important;
+  color: #fff !important;
+  border-color: #d50000;
+}
+
+.default {
+  background-color: #333;
+  color: #eee;
+}
+
+/* ===== Кнопки меню и завершения ===== */
+.menu-button {
+  background: #00e5ff;
+  color: #111;
+  font-weight: bold;
+}
+
+.menu-button:hover {
+  background: #00b8d4;
+}
+
+/* ===== История ===== */
+.history-item {
+  background-color: #292929;
+  border-left: 5px solid #00ffc6;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 10px;
+  color: #ccc;
+}
